@@ -22,6 +22,9 @@ venv.bak/
 # VS Code
 .vscode/
 
+# macOS
+.DS_Store
+
 # mypy
 .mypy_cache/
 .dmypy.json
@@ -58,3 +61,4 @@ scripts/
 !/README.md
 !/CODE_OF_CONDUCT.md
 !/CONTRIBUTING.md
+/*.DS_Store
